@@ -1,256 +1,298 @@
 {
-  "fetchedAt": "2026-11-28T22:51:15.318Z",
+  "fetchedAt": "2026-11-29T14:22:40.203Z",
   "events": [
     {
-      "time": "2026-11-23T08:15:00.000Z",
-      "title": "French Flash Manufacturing PMI",
-      "currency": "EUR",
-      "impact": "medium",
-      "consensus": 49.8,
-      "prior": 49.3,
-      "affects": [
-        "EURUSD"
-      ]
-    },
-    {
-      "time": "2026-11-23T08:15:00.000Z",
-      "title": "French Flash Services PMI",
-      "currency": "EUR",
-      "impact": "medium",
-      "consensus": 47.4,
-      "prior": 48.4,
-      "affects": [
-        "EURUSD"
-      ]
-    },
-    {
-      "time": "2026-11-23T08:30:00.000Z",
-      "title": "German Flash Manufacturing PMI",
-      "currency": "EUR",
-      "impact": "medium",
-      "consensus": 54.1,
-      "prior": 54.2,
-      "affects": [
-        "EURUSD"
-      ]
-    },
-    {
-      "time": "2026-11-23T08:30:00.000Z",
-      "title": "German Flash Services PMI",
-      "currency": "EUR",
-      "impact": "medium",
-      "consensus": 52.4,
-      "prior": 51.7,
-      "affects": [
-        "EURUSD"
-      ]
-    },
-    {
-      "time": "2026-11-23T09:30:00.000Z",
-      "title": "Flash Manufacturing PMI",
-      "currency": "GBP",
-      "impact": "medium",
-      "consensus": 53,
-      "prior": 52.8,
-      "affects": [
-        "GBPUSD"
-      ]
-    },
-    {
-      "time": "2026-11-23T09:30:00.000Z",
-      "title": "Flash Services PMI",
-      "currency": "GBP",
-      "impact": "medium",
-      "consensus": 53,
-      "prior": 53.1,
-      "affects": [
-        "GBPUSD"
-      ]
-    },
-    {
-      "time": "2026-11-23T14:45:00.000Z",
-      "title": "Flash Manufacturing PMI",
-      "currency": "USD",
-      "impact": "medium",
-      "consensus": 54.5,
-      "prior": 56,
-      "affects": [
-        "EURUSD",
-        "GBPUSD",
-        "USDJPY",
-        "XAUUSD",
-        "XAGUSD",
-        "NAS100",
-        "AUDUSD",
-        "USDCAD",
-        "USDCHF",
-        "NZDUSD"
-      ]
-    },
-    {
-      "time": "2026-11-23T14:45:00.000Z",
-      "title": "Flash Services PMI",
-      "currency": "USD",
-      "impact": "medium",
-      "consensus": 55.6,
-      "prior": 57.9,
-      "affects": [
-        "EURUSD",
-        "GBPUSD",
-        "USDJPY",
-        "XAUUSD",
-        "XAGUSD",
-        "NAS100",
-        "AUDUSD",
-        "USDCAD",
-        "USDCHF",
-        "NZDUSD"
-      ]
-    },
-    {
-      "time": "2026-11-24T15:00:00.000Z",
-      "title": "CB Consumer Confidence",
-      "currency": "USD",
-      "impact": "medium",
-      "consensus": 92.4,
-      "prior": 91.7,
-      "affects": [
-        "EURUSD",
-        "GBPUSD",
-        "USDJPY",
-        "XAUUSD",
-        "XAGUSD",
-        "NAS100",
-        "AUDUSD",
-        "USDCAD",
-        "USDCHF",
-        "NZDUSD"
-      ]
-    },
-    {
-      "time": "2026-11-24T17:25:00.000Z",
-      "title": "BOC Gov Macklem Speaks",
-      "currency": "CAD",
-      "impact": "medium",
+      "time": "2026-11-30T01:05:00.000Z",
+      "title": "BOJ Gov Ueda Speaks",
+      "currency": "JPY",
+      "impact": "high",
       "consensus": null,
       "prior": null,
+      "affects": [
+        "USDJPY"
+      ]
+    },
+    {
+      "time": "2026-11-30T07:29:00.000Z",
+      "title": "German Prelim CPI m/m",
+      "currency": "EUR",
+      "impact": "medium",
+      "consensus": -0.3,
+      "prior": -0.2,
+      "affects": [
+        "EURUSD"
+      ]
+    },
+    {
+      "time": "2026-11-30T13:30:00.000Z",
+      "title": "GDP m/m",
+      "currency": "CAD",
+      "impact": "high",
+      "consensus": -0.1,
+      "prior": 0,
       "affects": [
         "USDCAD"
       ]
     },
     {
-      "time": "2026-11-25T00:30:00.000Z",
-      "title": "CPI m/m",
-      "currency": "AUD",
-      "impact": "high",
-      "consensus": 0.4,
-      "prior": 0.8,
-      "affects": [
-        "AUDUSD"
-      ]
-    },
-    {
-      "time": "2026-11-25T00:30:00.000Z",
-      "title": "CPI y/y",
-      "currency": "AUD",
-      "impact": "high",
-      "consensus": 4.7,
-      "prior": 4.3,
-      "affects": [
-        "AUDUSD"
-      ]
-    },
-    {
-      "time": "2026-11-25T00:30:00.000Z",
-      "title": "Trimmed Mean CPI m/m",
-      "currency": "AUD",
-      "impact": "high",
-      "consensus": 0.3,
-      "prior": 0.3,
-      "affects": [
-        "AUDUSD"
-      ]
-    },
-    {
-      "time": "2026-11-25T13:30:00.000Z",
-      "title": "Core PCE Price Index m/m",
-      "currency": "USD",
-      "impact": "high",
-      "consensus": 0.3,
-      "prior": 0.3,
-      "affects": [
-        "EURUSD",
-        "GBPUSD",
-        "USDJPY",
-        "XAUUSD",
-        "XAGUSD",
-        "NAS100",
-        "AUDUSD",
-        "USDCAD",
-        "USDCHF",
-        "NZDUSD"
-      ]
-    },
-    {
-      "time": "2026-11-25T13:30:00.000Z",
-      "title": "Prelim GDP q/q",
-      "currency": "USD",
-      "impact": "high",
-      "consensus": 3.5,
-      "prior": 3.4,
-      "affects": [
-        "EURUSD",
-        "GBPUSD",
-        "USDJPY",
-        "XAUUSD",
-        "XAGUSD",
-        "NAS100",
-        "AUDUSD",
-        "USDCAD",
-        "USDCHF",
-        "NZDUSD"
-      ]
-    },
-    {
-      "time": "2026-11-25T13:30:00.000Z",
-      "title": "Prelim GDP Price Index q/q",
-      "currency": "USD",
-      "impact": "medium",
-      "consensus": 2.3,
-      "prior": 2.3,
-      "affects": [
-        "EURUSD",
-        "GBPUSD",
-        "USDJPY",
-        "XAUUSD",
-        "XAGUSD",
-        "NAS100",
-        "AUDUSD",
-        "USDCAD",
-        "USDCHF",
-        "NZDUSD"
-      ]
-    },
-    {
-      "time": "2026-11-25T14:15:00.000Z",
-      "title": "Monetary Policy Report Hearings",
-      "currency": "GBP",
+      "time": "2026-11-30T14:30:00.000Z",
+      "title": "ECB President Lagarde Speaks",
+      "currency": "EUR",
       "impact": "medium",
       "consensus": null,
       "prior": null,
       "affects": [
-        "GBPUSD"
+        "EURUSD"
       ]
     },
     {
-      "time": "2026-11-26T23:30:00.000Z",
-      "title": "Tokyo Core CPI y/y",
-      "currency": "JPY",
+      "time": "2026-11-30T16:30:00.000Z",
+      "title": "ECB President Lagarde Speaks",
+      "currency": "EUR",
       "impact": "medium",
-      "consensus": 3,
-      "prior": 2.6,
+      "consensus": null,
+      "prior": null,
       "affects": [
-        "USDJPY"
+        "EURUSD"
+      ]
+    },
+    {
+      "time": "2026-12-01T08:15:00.000Z",
+      "title": "RBA Gov Bullock Speaks",
+      "currency": "AUD",
+      "impact": "high",
+      "consensus": null,
+      "prior": null,
+      "affects": [
+        "AUDUSD"
+      ]
+    },
+    {
+      "time": "2026-12-01T10:00:00.000Z",
+      "title": "Core CPI Flash Estimate y/y",
+      "currency": "EUR",
+      "impact": "medium",
+      "consensus": 2.6,
+      "prior": 2.5,
+      "affects": [
+        "EURUSD"
+      ]
+    },
+    {
+      "time": "2026-12-01T10:00:00.000Z",
+      "title": "CPI Flash Estimate y/y",
+      "currency": "EUR",
+      "impact": "medium",
+      "consensus": 3.8,
+      "prior": 4,
+      "affects": [
+        "EURUSD"
+      ]
+    },
+    {
+      "time": "2026-12-01T15:00:00.000Z",
+      "title": "ISM Manufacturing PMI",
+      "currency": "USD",
+      "impact": "medium",
+      "consensus": 55.2,
+      "prior": 55.5,
+      "affects": [
+        "EURUSD",
+        "GBPUSD",
+        "USDJPY",
+        "XAUUSD",
+        "XAGUSD",
+        "NAS100",
+        "AUDUSD",
+        "USDCAD",
+        "USDCHF",
+        "NZDUSD"
+      ]
+    },
+    {
+      "time": "2026-12-01T15:00:00.000Z",
+      "title": "JOLTS Job Openings",
+      "currency": "USD",
+      "impact": "medium",
+      "consensus": 7.49,
+      "prior": 7.52,
+      "affects": [
+        "EURUSD",
+        "GBPUSD",
+        "USDJPY",
+        "XAUUSD",
+        "XAGUSD",
+        "NAS100",
+        "AUDUSD",
+        "USDCAD",
+        "USDCHF",
+        "NZDUSD"
+      ]
+    },
+    {
+      "time": "2026-12-02T00:30:00.000Z",
+      "title": "GDP q/q",
+      "currency": "AUD",
+      "impact": "high",
+      "consensus": 0.5,
+      "prior": 0.4,
+      "affects": [
+        "AUDUSD"
+      ]
+    },
+    {
+      "time": "2026-12-02T07:30:00.000Z",
+      "title": "CPI m/m",
+      "currency": "CHF",
+      "impact": "high",
+      "consensus": -0.3,
+      "prior": 0.2,
+      "affects": [
+        "USDCHF"
+      ]
+    },
+    {
+      "time": "2026-12-02T08:40:00.000Z",
+      "title": "ECB President Lagarde Speaks",
+      "currency": "EUR",
+      "impact": "medium",
+      "consensus": null,
+      "prior": null,
+      "affects": [
+        "EURUSD"
+      ]
+    },
+    {
+      "time": "2026-12-03T09:00:00.000Z",
+      "title": "ECB President Lagarde Speaks",
+      "currency": "EUR",
+      "impact": "medium",
+      "consensus": null,
+      "prior": null,
+      "affects": [
+        "EURUSD"
+      ]
+    },
+    {
+      "time": "2026-12-03T15:00:00.000Z",
+      "title": "ISM Services PMI",
+      "currency": "USD",
+      "impact": "medium",
+      "consensus": 54.6,
+      "prior": 54.5,
+      "affects": [
+        "EURUSD",
+        "GBPUSD",
+        "USDJPY",
+        "XAUUSD",
+        "XAGUSD",
+        "NAS100",
+        "AUDUSD",
+        "USDCAD",
+        "USDCHF",
+        "NZDUSD"
+      ]
+    },
+    {
+      "time": "2026-12-04T13:30:00.000Z",
+      "title": "Employment Change",
+      "currency": "CAD",
+      "impact": "high",
+      "consensus": 20.3,
+      "prior": -4.7,
+      "affects": [
+        "USDCAD"
+      ]
+    },
+    {
+      "time": "2026-12-04T13:30:00.000Z",
+      "title": "Unemployment Rate",
+      "currency": "CAD",
+      "impact": "high",
+      "consensus": 6.7,
+      "prior": 6.7,
+      "affects": [
+        "USDCAD"
+      ]
+    },
+    {
+      "time": "2026-12-04T13:30:00.000Z",
+      "title": "Average Hourly Earnings m/m",
+      "currency": "USD",
+      "impact": "high",
+      "consensus": 0.3,
+      "prior": 0.4,
+      "affects": [
+        "EURUSD",
+        "GBPUSD",
+        "USDJPY",
+        "XAUUSD",
+        "XAGUSD",
+        "NAS100",
+        "AUDUSD",
+        "USDCAD",
+        "USDCHF",
+        "NZDUSD"
+      ]
+    },
+    {
+      "time": "2026-12-04T13:30:00.000Z",
+      "title": "Non-Farm Employment Change",
+      "currency": "USD",
+      "impact": "high",
+      "consensus": 92,
+      "prior": 165,
+      "affects": [
+        "EURUSD",
+        "GBPUSD",
+        "USDJPY",
+        "XAUUSD",
+        "XAGUSD",
+        "NAS100",
+        "AUDUSD",
+        "USDCAD",
+        "USDCHF",
+        "NZDUSD"
+      ]
+    },
+    {
+      "time": "2026-12-04T15:00:00.000Z",
+      "title": "Prelim UoM Consumer Sentiment",
+      "currency": "USD",
+      "impact": "medium",
+      "consensus": 53.1,
+      "prior": 51,
+      "affects": [
+        "EURUSD",
+        "GBPUSD",
+        "USDJPY",
+        "XAUUSD",
+        "XAGUSD",
+        "NAS100",
+        "AUDUSD",
+        "USDCAD",
+        "USDCHF",
+        "NZDUSD"
+      ]
+    },
+    {
+      "time": "2026-12-04T15:00:00.000Z",
+      "title": "Prelim UoM Inflation Expectations",
+      "currency": "USD",
+      "impact": "medium",
+      "consensus": null,
+      "prior": 4.3,
+      "affects": [
+        "EURUSD",
+        "GBPUSD",
+        "USDJPY",
+        "XAUUSD",
+        "XAGUSD",
+        "NAS100",
+        "AUDUSD",
+        "USDCAD",
+        "USDCHF",
+        "NZDUSD"
       ]
     }
   ]
