@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T07:47:43.560Z",
+  "fetchedAt": "2026-12-01T23:59:00.932Z",
   "events": [
     {
       "time": "2026-11-29T11:15:00.000Z",
@@ -251,7 +251,7 @@
       "title": "Non-Farm Employment Change",
       "currency": "USD",
       "impact": "high",
-      "consensus": 94,
+      "consensus": 92,
       "prior": 165,
       "affects": [
         "EURUSD",
