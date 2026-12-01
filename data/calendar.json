@@ -1,6 +1,17 @@
 {
-  "fetchedAt": "2026-11-30T17:05:25.398Z",
+  "fetchedAt": "2026-12-01T07:47:43.560Z",
   "events": [
+    {
+      "time": "2026-11-29T11:15:00.000Z",
+      "title": "Spanish Parliamentary Election",
+      "currency": "EUR",
+      "impact": "medium",
+      "consensus": null,
+      "prior": null,
+      "affects": [
+        "EURUSD"
+      ]
+    },
     {
       "time": "2026-11-30T01:05:00.000Z",
       "title": "BOJ Gov Ueda Speaks",
@@ -94,7 +105,7 @@
       "title": "ISM Manufacturing PMI",
       "currency": "USD",
       "impact": "medium",
-      "consensus": 55.2,
+      "consensus": 55,
       "prior": 55.5,
       "affects": [
         "EURUSD",
@@ -114,7 +125,7 @@
       "title": "JOLTS Job Openings",
       "currency": "USD",
       "impact": "medium",
-      "consensus": 7.49,
+      "consensus": 7.44,
       "prior": 7.52,
       "affects": [
         "EURUSD",
@@ -145,7 +156,7 @@
       "title": "CPI m/m",
       "currency": "CHF",
       "impact": "high",
-      "consensus": -0.3,
+      "consensus": -0.2,
       "prior": 0.2,
       "affects": [
         "USDCHF"
@@ -198,7 +209,7 @@
       "title": "Employment Change",
       "currency": "CAD",
       "impact": "high",
-      "consensus": 20.3,
+      "consensus": 19.2,
       "prior": -4.7,
       "affects": [
         "USDCAD"
@@ -240,7 +251,7 @@
       "title": "Non-Farm Employment Change",
       "currency": "USD",
       "impact": "high",
-      "consensus": 92,
+      "consensus": 94,
       "prior": 165,
       "affects": [
         "EURUSD",
@@ -260,7 +271,7 @@
       "title": "Prelim UoM Consumer Sentiment",
       "currency": "USD",
       "impact": "medium",
-      "consensus": 53.1,
+      "consensus": 53.4,
       "prior": 51,
       "affects": [
         "EURUSD",
