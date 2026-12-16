@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T08:05:47.770Z",
+  "fetchedAt": "2026-12-16T16:05:22.639Z",
   "events": [
     {
       "time": "2026-12-14T13:30:00.000Z",
@@ -240,7 +240,7 @@
       "title": "Employment Change",
       "currency": "AUD",
       "impact": "high",
-      "consensus": 23,
+      "consensus": 21.5,
       "prior": -43.5,
       "affects": [
         "AUDUSD"
