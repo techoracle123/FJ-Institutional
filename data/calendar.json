@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T21:21:28.441Z",
+  "fetchedAt": "2026-12-18T11:27:04.200Z",
   "events": [
     {
       "time": "2026-12-14T13:30:00.000Z",
@@ -355,7 +355,7 @@
       ]
     },
     {
-      "time": "2026-12-18T03:30:00.000Z",
+      "time": "2026-12-18T02:53:00.000Z",
       "title": "BOJ Policy Rate",
       "currency": "JPY",
       "impact": "high",
@@ -366,7 +366,7 @@
       ]
     },
     {
-      "time": "2026-12-18T03:30:00.000Z",
+      "time": "2026-12-18T02:53:00.000Z",
       "title": "Monetary Policy Statement",
       "currency": "JPY",
       "impact": "high",
