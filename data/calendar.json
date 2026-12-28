@@ -1,6 +1,26 @@
 {
-  "fetchedAt": "2026-12-27T21:29:10.830Z",
+  "fetchedAt": "2026-12-28T14:31:42.320Z",
   "events": [
+    {
+      "time": "2026-12-28T14:30:00.000Z",
+      "title": "President Trump Speaks",
+      "currency": "USD",
+      "impact": "medium",
+      "consensus": null,
+      "prior": null,
+      "affects": [
+        "EURUSD",
+        "GBPUSD",
+        "USDJPY",
+        "XAUUSD",
+        "XAGUSD",
+        "NAS100",
+        "AUDUSD",
+        "USDCAD",
+        "USDCHF",
+        "NZDUSD"
+      ]
+    },
     {
       "time": "2026-12-30T19:00:00.000Z",
       "title": "FOMC Meeting Minutes",
